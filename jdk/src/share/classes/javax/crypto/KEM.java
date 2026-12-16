@@ -64,25 +64,21 @@ import java.util.Objects;
  * new shared secret and key encapsulation message.
  * <p>
  *
- * Example (requires a provider implementing DHKEM):
+ * Example using a provider-supplied {@code KEM} and a compatible key pair,
+ * with default algorithm parameters:
  * <pre>{@code
- *    // Receiver side
- *    KeyPairGenerator kpg = KeyPairGenerator.getInstance("EC");
- *    kpg.initialize(new java.security.spec.ECGenParameterSpec("secp256r1"));
- *    KeyPair kp = kpg.generateKeyPair();
+ *    static void example(KEM kem, KeyPair kp) throws GeneralSecurityException {
+ *        // Sender side
+ *        KEM.Encapsulated encapsulated =
+ *                kem.newEncapsulator(kp.getPublic()).encapsulate();
+ *        SecretKey k1 = encapsulated.key();
  *
- *    // Sender side
- *    KEM kem1 = KEM.getInstance("DHKEM");
- *    KEM.Encapsulator sender = kem1.newEncapsulator(kp.getPublic());
- *    KEM.Encapsulated encapsulated = sender.encapsulate();
- *    SecretKey k1 = encapsulated.key();
+ *        // Receiver side
+ *        SecretKey k2 = kem.newDecapsulator(kp.getPrivate())
+ *                .decapsulate(encapsulated.encapsulation());
  *
- *    // Receiver side
- *    KEM kem2 = KEM.getInstance("DHKEM");
- *    KEM.Decapsulator receiver = kem2.newDecapsulator(kp.getPrivate());
- *    SecretKey k2 = receiver.decapsulate(encapsulated.encapsulation());
- *
- *    assert Arrays.equals(k1.getEncoded(), k2.getEncoded());
+ *        assert Arrays.equals(k1.getEncoded(), k2.getEncoded());
+ *    }
  * }</pre>
  *
  * @apiNote This class is defined in Java SE 8 Maintenance Release 7.
@@ -532,8 +528,8 @@ public final class KEM {
      *
      * @param algorithm the name of the KEM algorithm.
      *          See the {@code KEM} section in the <a href=
-     *          "{@docRoot}/../specs/security/standard-names.html#kem-algorithms">
-     *          Java Security Standard Algorithm Names Specification</a>
+     *          "{@docRoot}/../technotes/guides/security/StandardNames.html#KEM">
+     *          Java Cryptography Architecture Standard Algorithm Name Documentation</a>
      *          for information about standard KEM algorithm names.
      * @return the new {@code KEM} object
      * @throws NoSuchAlgorithmException if no {@code Provider} supports a
@@ -566,8 +562,8 @@ public final class KEM {
      *
      * @param algorithm the name of the KEM algorithm.
      *          See the {@code KEM} section in the <a href=
-     *          "{@docRoot}/../specs/security/standard-names.html#kem-algorithms">
-     *          Java Security Standard Algorithm Names Specification</a>
+     *          "{@docRoot}/../technotes/guides/security/StandardNames.html#KEM">
+     *          Java Cryptography Architecture Standard Algorithm Name Documentation</a>
      *          for information about standard KEM algorithm names.
      * @param provider the provider. If {@code null}, this method is equivalent
      *                 to {@link #getInstance(String)}.
@@ -597,8 +593,8 @@ public final class KEM {
      *
      * @param algorithm the name of the KEM algorithm.
      *          See the {@code KEM} section in the <a href=
-     *          "{@docRoot}/../specs/security/standard-names.html#kem-algorithms">
-     *          Java Security Standard Algorithm Names Specification</a>
+     *          "{@docRoot}/../technotes/guides/security/StandardNames.html#KEM">
+     *          Java Cryptography Architecture Standard Algorithm Name Documentation</a>
      *          for information about standard KEM algorithm names.
      * @param provider the provider. If {@code null}, this method is equivalent
      *                 to {@link #getInstance(String)}.
