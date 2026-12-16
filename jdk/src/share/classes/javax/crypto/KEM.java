@@ -527,10 +527,6 @@ public final class KEM {
      * Returns a {@code KEM} object that implements the specified algorithm.
      *
      * @param algorithm the name of the KEM algorithm.
-     *          See the {@code KEM} section in the <a href=
-     *          "{@docRoot}/../technotes/guides/security/StandardNames.html#KEM">
-     *          Java Cryptography Architecture Standard Algorithm Name Documentation</a>
-     *          for information about standard KEM algorithm names.
      * @return the new {@code KEM} object
      * @throws NoSuchAlgorithmException if no {@code Provider} supports a
      *         {@code KEM} implementation for the specified algorithm
@@ -561,10 +557,6 @@ public final class KEM {
      * from the specified security provider.
      *
      * @param algorithm the name of the KEM algorithm.
-     *          See the {@code KEM} section in the <a href=
-     *          "{@docRoot}/../technotes/guides/security/StandardNames.html#KEM">
-     *          Java Cryptography Architecture Standard Algorithm Name Documentation</a>
-     *          for information about standard KEM algorithm names.
      * @param provider the provider. If {@code null}, this method is equivalent
      *                 to {@link #getInstance(String)}.
      * @return the new {@code KEM} object
@@ -592,10 +584,6 @@ public final class KEM {
      * from the specified security provider.
      *
      * @param algorithm the name of the KEM algorithm.
-     *          See the {@code KEM} section in the <a href=
-     *          "{@docRoot}/../technotes/guides/security/StandardNames.html#KEM">
-     *          Java Cryptography Architecture Standard Algorithm Name Documentation</a>
-     *          for information about standard KEM algorithm names.
      * @param provider the provider. If {@code null}, this method is equivalent
      *                 to {@link #getInstance(String)}.
      * @return the new {@code KEM} object
