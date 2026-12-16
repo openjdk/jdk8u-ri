@@ -526,7 +526,7 @@ public final class KEM {
     /**
      * Returns a {@code KEM} object that implements the specified algorithm.
      *
-     * @param algorithm the name of the KEM algorithm.
+     * @param algorithm the name of the KEM algorithm
      * @return the new {@code KEM} object
      * @throws NoSuchAlgorithmException if no {@code Provider} supports a
      *         {@code KEM} implementation for the specified algorithm
@@ -556,7 +556,7 @@ public final class KEM {
      * Returns a {@code KEM} object that implements the specified algorithm
      * from the specified security provider.
      *
-     * @param algorithm the name of the KEM algorithm.
+     * @param algorithm the name of the KEM algorithm
      * @param provider the provider. If {@code null}, this method is equivalent
      *                 to {@link #getInstance(String)}.
      * @return the new {@code KEM} object
@@ -583,7 +583,7 @@ public final class KEM {
      * Returns a {@code KEM} object that implements the specified algorithm
      * from the specified security provider.
      *
-     * @param algorithm the name of the KEM algorithm.
+     * @param algorithm the name of the KEM algorithm
      * @param provider the provider. If {@code null}, this method is equivalent
      *                 to {@link #getInstance(String)}.
      * @return the new {@code KEM} object
