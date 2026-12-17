@@ -40,7 +40,7 @@ import java.util.Optional;
  * are unpruned, and implementations will need to prune the array before
  * using it in any numerical operations.
  *
- * @apiNote This interface is defined in a Java SE 8 Maintenance Release.
+ * @apiNote This interface is defined in Java SE 8 Maintenance Release 7.
  * @since 8
  */
 public interface XECPrivateKey extends XECKey, PrivateKey {

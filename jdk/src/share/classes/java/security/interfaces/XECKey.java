@@ -33,7 +33,7 @@ import java.security.spec.AlgorithmParameterSpec;
  * 7748 such as the XDH {@code KeyAgreement} algorithm. This interface allows
  * access to the algorithm parameters associated with the key.
  *
- * @apiNote This interface is defined in a Java SE 8 Maintenance Release.
+ * @apiNote This interface is defined in Java SE 8 Maintenance Release 7.
  * @since 8
  */
 public interface XECKey {

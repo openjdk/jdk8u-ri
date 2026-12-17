@@ -36,7 +36,7 @@ import java.util.Objects;
  * element is represented by a BigInteger which may hold any value. That is,
  * the BigInteger is not restricted to the range of canonical field elements.
  *
- * @apiNote This class is defined in a Java SE 8 Maintenance Release.
+ * @apiNote This class is defined in Java SE 8 Maintenance Release 7.
  * @since 8
  */
 public class XECPublicKeySpec implements KeySpec {

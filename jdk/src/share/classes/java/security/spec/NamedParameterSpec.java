@@ -36,7 +36,7 @@ import java.util.Objects;
  * "{@docRoot}/../technotes/guides/security/StandardNames.html#ParameterSpec">
  *          Java Security Standard Algorithm Names Specification</a>.
  *
- * @apiNote This class is defined in a Java SE 8 Maintenance Release.
+ * @apiNote This class is defined in Java SE 8 Maintenance Release 7.
  * @since 8
  *
  */

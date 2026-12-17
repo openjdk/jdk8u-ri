@@ -40,7 +40,7 @@ import java.security.PublicKey;
  * which may hold any value. That is, the BigInteger is not restricted to the
  * range of canonical field elements.
  *
- * @apiNote This interface is defined in a Java SE 8 Maintenance Release.
+ * @apiNote This interface is defined in Java SE 8 Maintenance Release 7.
  * @since 8
  */
 public interface XECPublicKey extends XECKey, PublicKey {

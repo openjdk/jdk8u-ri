@@ -35,7 +35,7 @@ import java.util.Objects;
  * All arrays in this spec are unpruned, and implementations will need to prune
  * the array before using it in any numerical operations.
  *
- * @apiNote This class is defined in a Java SE 8 Maintenance Release.
+ * @apiNote This class is defined in Java SE 8 Maintenance Release 7.
  * @since 8
  */
 public class XECPrivateKeySpec implements KeySpec {
