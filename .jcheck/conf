@@ -1,7 +1,7 @@
 [general]
 project=jdk8u
 jbs=JDK
-version=8u44
+version=8u46
 
 [checks]
 error=author,committer,reviewers,merge,issues,executable,symlink,message,hg-tag,whitespace
