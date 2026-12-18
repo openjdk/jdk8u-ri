@@ -238,7 +238,6 @@ public class RSA_KEM {
         }
 
         static RSAKEMParameterSpec decode(byte[] der) throws IOException {
-            System.out.println(new sun.misc.HexDumpEncoder().encodeBuffer(der));
             String kdfAlg, encAlg, hashAlg;
             int kdfLen;
             byte[] fixedInfo;
@@ -312,7 +311,7 @@ public class RSA_KEM {
             return new ObjectIdentifier(s);
         }
 
-        // JDK 11 predates KnownOIDs. These are the algorithm names used here.
+        // JDK 8 predates KnownOIDs. These are the algorithm names used here.
         static String algorithmName(ObjectIdentifier oid) {
             String value = oid.toString();
             if (value.equals("2.16.840.1.101.3.4.2.1")) {
